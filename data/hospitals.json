@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "disclaimer": "Simulation for learning. Not for real emergencies.",
+    "total": 5
+  },
+  "hospitals": [
+    {
+      "id": "HSP-01",
+      "name": "Central General Hospital",
+      "location": "J15",
+      "specialities": [
+        "emergency",
+        "cardiac",
+        "trauma",
+        "respiratory"
+      ],
+      "total_beds": 10,
+      "free_beds": 4,
+      "emergency_capable": true
+    },
+    {
+      "id": "HSP-02",
+      "name": "Northgate Neuro & Cardiac Center",
+      "location": "J04",
+      "specialities": [
+        "emergency",
+        "cardiac",
+        "stroke"
+      ],
+      "total_beds": 8,
+      "free_beds": 3,
+      "emergency_capable": true
+    },
+    {
+      "id": "HSP-03",
+      "name": "Westside Trauma Institute",
+      "location": "J11",
+      "specialities": [
+        "emergency",
+        "trauma",
+        "respiratory"
+      ],
+      "total_beds": 8,
+      "free_beds": 3,
+      "emergency_capable": true
+    },
+    {
+      "id": "HSP-04",
+      "name": "Eastpark Stroke & Medical Center",
+      "location": "J20",
+      "specialities": [
+        "emergency",
+        "stroke",
+        "respiratory",
+        "general"
+      ],
+      "total_beds": 6,
+      "free_beds": 2,
+      "emergency_capable": true
+    },
+    {
+      "id": "HSP-05",
+      "name": "Southbridge Community Hospital",
+      "location": "J28",
+      "specialities": [
+        "emergency",
+        "general",
+        "respiratory",
+        "cardiac"
+      ],
+      "total_beds": 6,
+      "free_beds": 2,
+      "emergency_capable": true
+    }
+  ]
+}

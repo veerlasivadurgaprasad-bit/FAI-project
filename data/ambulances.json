@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "disclaimer": "Simulation for learning. Not for real emergencies.",
+    "total": 6
+  },
+  "ambulances": [
+    {
+      "id": "AMB-01",
+      "name": "Alpha-1 (ALS)",
+      "type": "ALS",
+      "location": "J03",
+      "status": "free",
+      "equipment": [
+        "defibrillator",
+        "ventilator",
+        "stroke_kit",
+        "trauma_kit",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "AMB-02",
+      "name": "Alpha-2 (ALS)",
+      "type": "ALS",
+      "location": "J17",
+      "status": "free",
+      "equipment": [
+        "defibrillator",
+        "ventilator",
+        "stroke_kit",
+        "trauma_kit",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "AMB-03",
+      "name": "Alpha-3 (ALS)",
+      "type": "ALS",
+      "location": "J26",
+      "status": "free",
+      "equipment": [
+        "defibrillator",
+        "ventilator",
+        "stroke_kit",
+        "trauma_kit",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "AMB-04",
+      "name": "Bravo-1 (BLS)",
+      "type": "BLS",
+      "location": "J08",
+      "status": "free",
+      "equipment": [
+        "basic_first_aid",
+        "splints",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "AMB-05",
+      "name": "Bravo-2 (BLS)",
+      "type": "BLS",
+      "location": "J14",
+      "status": "free",
+      "equipment": [
+        "basic_first_aid",
+        "splints",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "AMB-06",
+      "name": "Bravo-3 (BLS)",
+      "type": "BLS",
+      "location": "J22",
+      "status": "free",
+      "equipment": [
+        "basic_first_aid",
+        "splints",
+        "oxygen"
+      ]
+    }
+  ]
+}

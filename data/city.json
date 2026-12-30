@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "city_name": "SimCity Metro (Fictional)",
+    "disclaimer": "Simulation for learning. Not for real emergencies.",
+    "units": {
+      "distance": "km",
+      "speed": "km/h",
+      "time": "minutes"
+    },
+    "max_speed_kmh": 60.0,
+    "seed": 42
+  },
+  "junctions": [
+    {
+      "id": "J01",
+      "name": "Pinecrest Gate",
+      "district": "North",
+      "x": 1.07,
+      "y": 8.36
+    },
+    {
+      "id": "J02",
+      "name": "Northfield Plaza",
+      "district": "North",
+      "x": 2.59,
+      "y": 8.46
+    },
+    {
+      "id": "J03",
+      "name": "Alder Crossing",
+      "district": "North",
+      "x": 4.52,
+      "y": 8.69
+    },
+    {
+      "id": "J04",
+      "name": "Northgate Circle",
+      "district": "North",
+      "x": 6.4,
+      "y": 8.39
+    },
+    {
+      "id": "J05",
+      "name": "Maple Ridge",
+      "district": "Northeast",
+      "x": 7.86,
+      "y": 8.36
+    },
+    {
+      "id": "J06",
+      "name": "Summit Park",
+      "district": "Northeast",
+      "x": 9.36,
+      "y": 8.6
+    },
+    {
+      "id": "J07",
+      "name": "Birchwood Corner",
+      "district": "Northwest",
+      "x": 0.76,
+      "y": 6.65
+    },
+    {
+      "id": "J08",
+      "name": "Lakeside Mall",
+      "district": "North",
+      "x": 2.77,
+      "y": 6.82
+    },
+    {
+      "id": "J09",
+      "name": "Cedar Junction",
+      "district": "Central",
+      "x": 4.26,
+      "y": 6.84
+    },
+    {
+      "id": "J10",
+      "name": "University Square",
+      "district": "Central",
+      "x": 6.35,
+      "y": 6.55
+    },
+    {
+      "id": "J11",
+      "name": "Westside Depot",
+      "district": "West",
+      "x": 8.05,
+      "y": 6.9
+    },
+    {
+      "id": "J12",
+      "name": "Highland Terrace",
+      "district": "East",
+      "x": 9.42,
+      "y": 6.63
+    },
+    {
+      "id": "J13",
+      "name": "Millbrook Cross",
+      "district": "West",
+      "x": 1.23,
+      "y": 4.82
+    },
+    {
+      "id": "J14",
+      "name": "Old Market",
+      "district": "Central",
+      "x": 2.5,
+      "y": 4.7
+    },
+    {
+      "id": "J15",
+      "name": "Central Hub",
+      "district": "Central",
+      "x": 4.57,
+      "y": 4.95
+    },
+    {
+      "id": "J16",
+      "name": "Civic Plaza",
+      "district": "Central",
+      "x": 6.35,
+      "y": 5.01
+    },
+    {
+      "id": "J17",
+      "name": "Riverside Point",
+      "district": "East",
+      "x": 7.92,
+      "y": 5.14
+    },
+    {
+      "id": "J18",
+      "name": "Eastline Station",
+      "district": "East",
+      "x": 9.44,
+      "y": 4.93
+    },
+    {
+      "id": "J19",
+      "name": "Harbor View",
+      "district": "Southwest",
+      "x": 1.16,
+      "y": 3.06
+    },
+    {
+      "id": "J20",
+      "name": "Eastpark Junction",
+      "district": "East",
+      "x": 2.88,
+      "y": 3.04
+    },
+    {
+      "id": "J21",
+      "name": "Greenfield Walk",
+      "district": "Central",
+      "x": 4.5,
+      "y": 2.77
+    },
+    {
+      "id": "J22",
+      "name": "Oakwood Square",
+      "district": "South",
+      "x": 6.06,
+      "y": 2.89
+    },
+    {
+      "id": "J23",
+      "name": "Station Road",
+      "district": "South",
+      "x": 7.69,
+      "y": 2.87
+    },
+    {
+      "id": "J24",
+      "name": "Sunset Corner",
+      "district": "Southeast",
+      "x": 9.3,
+      "y": 2.89
+    },
+    {
+      "id": "J25",
+      "name": "Meadow Lane",
+      "district": "Southwest",
+      "x": 1.07,
+      "y": 1.03
+    },
+    {
+      "id": "J26",
+      "name": "Southyard Gate",
+      "district": "South",
+      "x": 2.64,
+      "y": 0.95
+    },
+    {
+      "id": "J27",
+      "name": "Canal Bridge",
+      "district": "South",
+      "x": 4.28,
+      "y": 1.32
+    },
+    {
+      "id": "J28",
+      "name": "Southbridge Plaza",
+      "district": "South",
+      "x": 6.27,
+      "y": 1.15
+    },
+    {
+      "id": "J29",
+      "name": "Willow Bend",
+      "district": "Southeast",
+      "x": 7.74,
+      "y": 1.21
+    },
+    {
+      "id": "J30",
+      "name": "Valley End",
+      "district": "Southeast",
+      "x": 9.33,
+      "y": 1.04
+    }
+  ],
+  "roads": [
+    {
+      "id": "R01",
+      "name": "Cedar Boulevard 01",
+      "from": "J01",
+      "to": "J02",
+      "distance_km": 1.95,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R02",
+      "name": "Pine Boulevard 02",
+      "from": "J02",
+      "to": "J03",
+      "distance_km": 2.32,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R03",
+      "name": "Maple Boulevard 03",
+      "from": "J03",
+      "to": "J04",
+      "distance_km": 2.23,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R04",
+      "name": "Birch Boulevard 04",
+      "from": "J04",
+      "to": "J05",
+      "distance_km": 1.76,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R05",
+      "name": "Willow Boulevard 05",
+      "from": "J05",
+      "to": "J06",
+      "distance_km": 1.89,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R06",
+      "name": "Meadow Street 06",
+      "from": "J07",
+      "to": "J08",
+      "distance_km": 2.47,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R07",
+      "name": "Harbor Road 07",
+      "from": "J08",
+      "to": "J09",
+      "distance_km": 1.63,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R08",
+      "name": "Ridge Boulevard 08",
+      "from": "J09",
+      "to": "J10",
+      "distance_km": 2.21,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R09",
+      "name": "Valley Way 09",
+      "from": "J10",
+      "to": "J11",
+      "distance_km": 1.94,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R10",
+      "name": "Brook Avenue 10",
+      "from": "J11",
+      "to": "J12",
+      "distance_km": 1.54,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R11",
+      "name": "Crest Boulevard 11",
+      "from": "J13",
+      "to": "J14",
+      "distance_km": 1.39,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R12",
+      "name": "Elm Boulevard 12",
+      "from": "J14",
+      "to": "J15",
+      "distance_km": 2.64,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R13",
+      "name": "Chestnut Boulevard 13",
+      "from": "J15",
+      "to": "J16",
+      "distance_km": 2.23,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R14",
+      "name": "Sycamore Boulevard 14",
+      "from": "J16",
+      "to": "J17",
+      "distance_km": 1.76,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R15",
+      "name": "Linden Boulevard 15",
+      "from": "J17",
+      "to": "J18",
+      "distance_km": 1.84,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R16",
+      "name": "River Street 16",
+      "from": "J19",
+      "to": "J20",
+      "distance_km": 1.95,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R17",
+      "name": "Garden Road 17",
+      "from": "J20",
+      "to": "J21",
+      "distance_km": 2.07,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R18",
+      "name": "Oakwood Boulevard 18",
+      "from": "J21",
+      "to": "J22",
+      "distance_km": 1.8,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R19",
+      "name": "Cedar Way 19",
+      "from": "J22",
+      "to": "J23",
+      "distance_km": 1.8,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R20",
+      "name": "Pine Avenue 20",
+      "from": "J23",
+      "to": "J24",
+      "distance_km": 1.77,
+      "speed_kmh": 40.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R21",
+      "name": "Maple Boulevard 21",
+      "from": "J25",
+      "to": "J26",
+      "distance_km": 1.85,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R22",
+      "name": "Birch Boulevard 22",
+      "from": "J26",
+      "to": "J27",
+      "distance_km": 1.85,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R23",
+      "name": "Willow Boulevard 23",
+      "from": "J27",
+      "to": "J28",
+      "distance_km": 2.36,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R24",
+      "name": "Meadow Boulevard 24",
+      "from": "J28",
+      "to": "J29",
+      "distance_km": 1.85,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R25",
+      "name": "Harbor Boulevard 25",
+      "from": "J29",
+      "to": "J30",
+      "distance_km": 1.82,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R26",
+      "name": "Ridge Street 26",
+      "from": "J01",
+      "to": "J07",
+      "distance_km": 1.9,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R27",
+      "name": "Valley Boulevard 27",
+      "from": "J02",
+      "to": "J08",
+      "distance_km": 2.11,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R28",
+      "name": "Brook Boulevard 28",
+      "from": "J03",
+      "to": "J09",
+      "distance_km": 2.17,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R29",
+      "name": "Crest Boulevard 29",
+      "from": "J04",
+      "to": "J10",
+      "distance_km": 1.95,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R30",
+      "name": "Elm Avenue 30",
+      "from": "J05",
+      "to": "J11",
+      "distance_km": 1.55,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R31",
+      "name": "Chestnut Boulevard 31",
+      "from": "J06",
+      "to": "J12",
+      "distance_km": 2.1,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R32",
+      "name": "Sycamore Road 32",
+      "from": "J07",
+      "to": "J13",
+      "distance_km": 2.25,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R33",
+      "name": "Linden Boulevard 33",
+      "from": "J08",
+      "to": "J14",
+      "distance_km": 2.63,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R34",
+      "name": "River Way 34",
+      "from": "J09",
+      "to": "J15",
+      "distance_km": 2.19,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R35",
+      "name": "Garden Boulevard 35",
+      "from": "J10",
+      "to": "J16",
+      "distance_km": 1.63,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R36",
+      "name": "Oakwood Street 36",
+      "from": "J11",
+      "to": "J17",
+      "distance_km": 2.0,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R37",
+      "name": "Cedar Boulevard 37",
+      "from": "J12",
+      "to": "J18",
+      "distance_km": 2.17,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R38",
+      "name": "Pine Boulevard 38",
+      "from": "J13",
+      "to": "J19",
+      "distance_km": 2.06,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R39",
+      "name": "Maple Boulevard 39",
+      "from": "J14",
+      "to": "J20",
+      "distance_km": 2.17,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R40",
+      "name": "Birch Avenue 40",
+      "from": "J15",
+      "to": "J21",
+      "distance_km": 2.72,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R41",
+      "name": "Willow Boulevard 41",
+      "from": "J16",
+      "to": "J22",
+      "distance_km": 2.23,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R42",
+      "name": "Meadow Road 42",
+      "from": "J17",
+      "to": "J23",
+      "distance_km": 2.77,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R43",
+      "name": "Harbor Boulevard 43",
+      "from": "J18",
+      "to": "J24",
+      "distance_km": 2.46,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R44",
+      "name": "Ridge Way 44",
+      "from": "J19",
+      "to": "J25",
+      "distance_km": 2.38,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R45",
+      "name": "Valley Boulevard 45",
+      "from": "J20",
+      "to": "J26",
+      "distance_km": 2.32,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R46",
+      "name": "Brook Street 46",
+      "from": "J21",
+      "to": "J27",
+      "distance_km": 1.75,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R47",
+      "name": "Crest Boulevard 47",
+      "from": "J22",
+      "to": "J28",
+      "distance_km": 1.87,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R48",
+      "name": "Elm Boulevard 48",
+      "from": "J23",
+      "to": "J29",
+      "distance_km": 1.9,
+      "speed_kmh": 35.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "local"
+    },
+    {
+      "id": "R49",
+      "name": "Chestnut Boulevard 49",
+      "from": "J24",
+      "to": "J30",
+      "distance_km": 2.13,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "arterial"
+    },
+    {
+      "id": "R50",
+      "name": "Sycamore Boulevard 50",
+      "from": "J02",
+      "to": "J09",
+      "distance_km": 2.6,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "express"
+    },
+    {
+      "id": "R51",
+      "name": "Linden Boulevard 51",
+      "from": "J09",
+      "to": "J16",
+      "distance_km": 3.08,
+      "speed_kmh": 60.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "express"
+    },
+    {
+      "id": "R52",
+      "name": "River Road 52",
+      "from": "J14",
+      "to": "J21",
+      "distance_km": 3.07,
+      "speed_kmh": 50.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    },
+    {
+      "id": "R53",
+      "name": "Garden Boulevard 53",
+      "from": "J21",
+      "to": "J28",
+      "distance_km": 2.78,
+      "speed_kmh": 50.0,
+      "traffic_factor": 1.0,
+      "blocked": false,
+      "road_class": "main"
+    }
+  ]
+}
